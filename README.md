@@ -24,30 +24,6 @@
 
 ---
 
-## 🧠 About Me
-
-```python
-class ShivanshKandwal:
-    def __init__(self):
-        self.name         = "Shivansh Kandwal"
-        self.degree       = "B.Tech CSE (Data Science) @ BPIT, GGSIPU Delhi"
-        self.cgpa         = 9.56
-        self.focus        = ["Machine Learning", "Generative AI", "NLP",
-                             "Computer Vision", "Full-Stack AI Apps"]
-        self.currently    = "Building AI-powered platforms that bridge research & real-world use"
-        self.published    = True   # IEEE / IJSREM research papers
-        self.hackathons   = ["SIH 2025 (Selected)", "BPIT Hackathon (1st Place)"]
-
-    def __str__(self):
-        return f"AI Engineer · Researcher · Builder — CGPA {self.cgpa}"
-
-me = ShivanshKandwal()
-print(me)
-# → AI Engineer · Researcher · Builder — CGPA 9.56
-```
-
-> 🎯 **Currently focused on:** Multimodal AI, Speech Emotion Recognition, and making AI tools that actually help people grow.
-
 ---
 
 ## 🚀 Featured Projects
@@ -137,12 +113,6 @@ print(me)
 
 ## 🏆 Achievements & Recognition
 
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=ShivanshKandwal&theme=tokyonight&no-frame=true&row=1&column=7&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 <br/>
 
 <div align="center">
@@ -180,23 +150,6 @@ print(me)
 
 </div>
 
----
-
-## 📈 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivanshKandwal/ShivanshKandwal/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivanshKandwal/ShivanshKandwal/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ShivanshKandwal/ShivanshKandwal/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
-> ⚙️ **Setup:** To enable the snake animation, add a GitHub Actions workflow — see [Platane/snk](https://github.com/Platane/snk) for the 5-minute setup.
-
----
 
 ## 🌱 Currently Working On
 
