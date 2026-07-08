@@ -24,19 +24,18 @@
 
 ---
 
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
+| 📡 **SignalScout** | Production-grade 5-agent LangGraph RAG system — ingests earnings calls (Whisper ASR), SEC filings (pgvector), stock charts (Idefics3), and financial news to synthesize cross-modal market signals | Python, LangGraph, FastAPI, pgvector, Groq, Gemini, Whisper | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/signalscout---Cross-modal-RAG-for-market-signals.) |
 | 🎨 **Kairo** | AI image generation & editing desktop app — ComfyUI frontend with a clean, network-accessible interface | JavaScript, ComfyUI, Electron | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/Kairo---image-generation-and-editing-frontend-application-based-on-comfyui-backend) |
-| 🎤 **VerbiQ** | AI-powered soft skills training & live interview simulation — hybrid TensorFlow + Gemini speech coaching | TypeScript, Python, Flask, TensorFlow, Gemini API | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/VerbIQ-Final-Build) |
+| 📊 **DevIntel** | State-of-the-art predictive analytics platform modeling developer profiles using multi-year Stack Overflow survey data — salary prediction, retention modeling, semantic search | Python, React, Vite, Gradio, scikit-learn, HuggingFace | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/dev_analysis_2) |
+| 🎤 **VerbiQ** | AI-powered soft skills training & live interview simulation — hybrid TensorFlow + Gemini speech coaching with 81.94% accuracy on RAVDESS | TypeScript, Python, Flask, TensorFlow, Gemini API | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/VerbIQ-Final-Build) |
 | 🌿 **Sus-10-able** | SIH 2025 selected project — gamified environmental education platform with Godot platformer + EcoScan AI | TypeScript, React, Godot, Python, Flask, Gemini | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/Sus-10-Able-Game---SIH-Selected-Project) |
 | 🛍️ **ShopEasy Insight Engine** | End-to-end consumer intelligence: SQL + NLP + Power BI to map customer journeys & sentiment | Python, SQL, NLP, Power BI, Jupyter | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/ShopEasy-Insight-Engine-Customer-Journey-Sentiment-Analytics) |
-| 🕹️ **Cool Mini-Games** | Browser-based interactive games built from scratch | HTML, CSS, JS | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/ShivanshKandwal/Cool-Mini-Games-I-Made) |
 
 </div>
 
@@ -51,57 +50,48 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-### AI / ML / Data Science
+### AI / ML & RAG
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Librosa](https://img.shields.io/badge/Librosa-FF4B4B?style=for-the-badge&logo=python&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-6E40C9?style=for-the-badge&logo=python&logoColor=white)
+
+### AI APIs & Inference
+![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper%20ASR-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-6E40C9?style=for-the-badge&logo=python&logoColor=white)
 
 ### Web & Backend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### AI APIs & Tools
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-6E40C9?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
 ### Infrastructure & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![ngrok](https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
 </div>
 
 ---
 
 ## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShivanshKandwal&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6E40C9&icon_color=6E40C9&text_color=ffffff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivanshKandwal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E40C9&text_color=ffffff"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ShivanshKandwal&theme=tokyonight&hide_border=true&background=0D1117&stroke=6E40C9&ring=6E40C9&fire=FF6B6B&currStreakLabel=6E40C9)](https://git.io/streak-stats)
-
-</div>
 
 <div align="center">
 
@@ -150,14 +140,15 @@
 
 </div>
 
+---
 
 ## 🌱 Currently Working On
 
 ```
+📡  SignalScout — multimodal upload endpoints, RAGAS eval, citation panel UI
+📊  DevIntel v2 — React + Vite dashboard with salary & retention forecasting
 🔬  Multimodal AI research — extending VerbiQ with visual behavioral analysis
-🎮  Sus-10-able v2 — new biome levels and mobile-first EcoScan
-📊  Solar distillation ML pipeline — SHAP analysis + publication-ready figures
-🤖  Exploring agentic AI workflows with LangChain and tool-calling LLMs
+☀️  Solar distillation ML pipeline — SHAP analysis + publication-ready figures
 ```
 
 ---
